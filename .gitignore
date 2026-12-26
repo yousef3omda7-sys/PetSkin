@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local data and training output
+data/
+checkpoints/
+logs/
+*.h5
+*.keras
+*.ckpt*
+
+# Local settings and files
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+/New folder/Pet Skin AI.pdf
